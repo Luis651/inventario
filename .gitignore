@@ -1,0 +1,16 @@
+#compilacio 
+bin/
+obj/
+
+#IDE
+.vs/
+.vscode/
+.*.user
+
+#archivos temporales
+*.log
+*.tmp
+
+#archivos del sistema
+.DS_Store
+Thumbs.db   
